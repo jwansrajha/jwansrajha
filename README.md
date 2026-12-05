@@ -1,13 +1,19 @@
-# Hi, I’m Jwan Rajha 👋
-**Computer Science student at Birzeit University**
+<p align="center"><img src="./assets/jwan-banner.svg" width="1000" alt="Jwan Rajha, Computer Science student at Birzeit University. Angular, TypeScript, Spring Boot, and PostgreSQL."></p>
 
-I build full-stack web apps with Angular, TypeScript, Spring Boot, and PostgreSQL. I enjoy connecting a simple interface to a backend that does the real work.
+I’m a Computer Science student at Birzeit University. I build full-stack web apps with Angular, TypeScript, Spring Boot, and PostgreSQL.
 
-## Featured projects
+## Featured project · Study Corner
 
-| Project | What it does |
-| :--- | :--- |
-| [Study Corner](https://github.com/jwansrajha/day19-study-corner) | Registration, login, and protected course pages. |
-| [Student Dashboard](https://github.com/jwansrajha/mini-student-dashboard-Day10) | A full-stack dashboard that loads student records from PostgreSQL. |
-| [Blush & Bloom](https://github.com/jwansrajha/day16-blush-bloom) | An Angular storefront with a shared shopping cart. |
-| [Student Grade Analyzer](https://github.com/jwansrajha/Day7-Student-Grade-Analyzer) | A Java CLI project that analyzes grades with Streams. |
+<a href="https://github.com/jwansrajha/day19-study-corner"><img src="./assets/study-corner.svg" width="1000" alt="Study Corner project illustration showing its sign-in flow. Open the repository."></a>
+
+**[Explore Study Corner →](https://github.com/jwansrajha/day19-study-corner)** · Angular routing, registration, and a Spring Boot login API. Course pages are protected by a route guard.
+
+## More projects
+
+<p align="center">
+<a href="https://github.com/jwansrajha/mini-student-dashboard-Day10"><img src="./assets/student-dashboard.svg" width="31%" alt="Student Dashboard: Angular, Spring Boot and PostgreSQL."></a>
+<a href="https://github.com/jwansrajha/day16-blush-bloom"><img src="./assets/blush-bloom.svg" width="31%" alt="Blush and Bloom: Angular storefront with a shared cart."></a>
+<a href="https://github.com/jwansrajha/Day7-Student-Grade-Analyzer"><img src="./assets/grade-analyzer.svg" width="31%" alt="Student Grade Analyzer: a Java CLI project using Streams."></a>
+</p>
+
+[Student Dashboard](https://github.com/jwansrajha/mini-student-dashboard-Day10) · [Blush & Bloom](https://github.com/jwansrajha/day16-blush-bloom) · [Student Grade Analyzer](https://github.com/jwansrajha/Day7-Student-Grade-Analyzer)

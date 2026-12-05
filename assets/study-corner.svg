@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="448" viewBox="0 0 1000 448" role="img" aria-labelledby="title"><title id="title">Study Corner project illustration, showing the sign-in flow</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#231330"/><stop offset="1" stop-color="#50254d"/></linearGradient><linearGradient id="btn"><stop stop-color="#693b9b"/><stop offset="1" stop-color="#8b498b"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#f4b9eb" opacity=".23"/></pattern></defs>
+<rect width="1000" height="448" rx="26" fill="url(#bg)"/><rect x="1" y="1" width="998" height="446" rx="25" fill="none" stroke="#79516f"/>
+<rect x="0" y="4" width="994" height="440" rx="26" fill="url(#dots)" opacity=".48"/>
+<g font-family="system-ui,-apple-system,sans-serif">
+<rect x="52" y="72" width="183" height="31" rx="15" fill="#492847" stroke="#8a527c"/>
+<text x="69" y="93" fill="#ffd0e4" font-size="12" font-weight="750" letter-spacing="2">01 / FEATURED BUILD</text>
+<text x="50" y="174" fill="#fff3ff" font-weight="750" font-size="61" letter-spacing="-2">Study Corner</text>
+<text x="54" y="225" fill="#f6d8ed" font-size="23">A little progress every day.</text>
+<text x="54" y="277" fill="#dfbddf" font-size="17">Registration, login and protected</text>
+<text x="54" y="303" fill="#dfbddf" font-size="17">course pages in one full-stack app.</text>
+<text x="54" y="369" fill="#fbb6d6" font-size="14" font-weight="700" letter-spacing="1.7">ANGULAR  /  SPRING BOOT</text>
+<rect x="516" y="56" width="437" height="348" rx="21" fill="#160e21" opacity=".65"/>
+<rect x="506" y="45" width="437" height="348" rx="21" fill="#faf0f8" stroke="#efbddd"/>
+<path d="M507 68a22 22 0 0 1 22-22h391a22 22 0 0 1 22 22v15H507Z" fill="#382244"/>
+<circle cx="528" cy="64" r="4" fill="#fa9fbf"/><circle cx="543" cy="64" r="4" fill="#dca1f0"/><circle cx="558" cy="64" r="4" fill="#b594df"/>
+<text x="728" y="68" text-anchor="middle" fill="#f3d5f2" font-size="12">Study Corner</text>
+<rect x="572" y="107" width="305" height="248" rx="19" fill="#fff" stroke="#ead6ea"/>
+<text x="599" y="135" fill="#87518e" font-size="10" font-weight="700" letter-spacing="2.2">STUDY CORNER</text>
+<text x="597" y="169" fill="#35223c" font-size="29" font-weight="750">Welcome back</text>
+<text x="599" y="192" fill="#765d7d" font-size="13">Your notes are waiting for you.</text>
+<rect x="599" y="207" width="251" height="33" rx="8" fill="#fcf7fb" stroke="#ead9eb"/><text x="612" y="228" fill="#765d7d" font-size="12">Email</text>
+<rect x="599" y="250" width="251" height="33" rx="8" fill="#fcf7fb" stroke="#ead9eb"/><text x="612" y="271" fill="#765d7d" font-size="12">Password</text>
+<rect x="599" y="297" width="251" height="34" rx="9" fill="url(#btn)"/><text x="724" y="319" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Log in</text>
+</g></svg>

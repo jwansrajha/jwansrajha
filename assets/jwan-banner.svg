@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title">
+<title id="title">Jwan Rajha, Computer Science student at Birzeit University</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#120d22"/><stop offset="1" stop-color="#351848"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#db68c9" stop-opacity=".33"/><stop offset="1" stop-color="#db68c9" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#d8b6ff" stroke-opacity=".1"/></pattern>
+<linearGradient id="accent"><stop stop-color="#eba9ff"/><stop offset="1" stop-color="#ff9bbc"/></linearGradient>
+</defs>
+<rect width="1000" height="320" rx="27" fill="url(#bg)"/><rect x="1" y="1" width="998" height="318" rx="26" fill="none" stroke="#744968"/>
+<rect x="567" y="16" width="415" height="288" rx="16" fill="url(#grid)"/><ellipse cx="784" cy="161" rx="205" ry="143" fill="url(#halo)"/>
+<g transform="translate(792 158)" fill="none">
+<circle r="103" stroke="#f0b4fc" stroke-opacity=".3" stroke-dasharray="3 8"/>
+<ellipse rx="109" ry="53" transform="rotate(-31)" stroke="#f4a5ec" stroke-width="1.2"/>
+<ellipse rx="109" ry="53" transform="rotate(31)" stroke="#b78cf9" stroke-width="1.2"/>
+<circle r="61" fill="#211531" stroke="#ebacf7" stroke-width="1.4"/>
+<circle cx="94" cy="-50" r="5" fill="#ffb3ce"/><circle cx="-93" cy="-45" r="4" fill="#e1b7ff"/>
+<path d="M-19-13-33 0l14 13m38-26L33 0 19 13M7-17-7 17" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="system-ui,-apple-system,sans-serif">
+<text x="54" y="66" fill="#ffc5dd" font-size="14" font-weight="700" letter-spacing="3.5">DEVELOPER PORTFOLIO</text>
+<text x="50" y="156" fill="#fff3ff" font-size="85" font-weight="750" letter-spacing="-4">Jwan Rajha</text>
+<text x="55" y="200" fill="#e9d8f6" font-size="23">Computer Science · Birzeit University</text>
+<path d="M55 229h43" stroke="#ffabca" stroke-width="2.5" stroke-linecap="round"/>
+<text x="55" y="263" fill="#e3c5f0" font-size="17">Angular · TypeScript · Spring Boot · PostgreSQL</text>
+<text x="938" y="282" text-anchor="end" fill="#dcb3ee" font-size="13" font-weight="600" letter-spacing="2">@JWANSRAJHA</text>
+</g></svg>
