@@ -2,7 +2,17 @@
 
 I’m a Computer Science student at Birzeit University. I build full-stack web apps with Angular, TypeScript, Spring Boot, and PostgreSQL.
 
-## Featured project · Study Corner
+## Featured project · The Weekend
+
+Explore and book fictional weekend experiences. Built with **Angular Signals**, **Bootstrap 5**, and **Spring Boot**, with **27 automated tests** across the frontend and backend.
+
+<a href="https://jwansrajha.github.io/day20-the-weekend/"><img src="./assets/the-weekend-preview.jpg" width="1000" alt="The Weekend app: a pottery studio in warm sunlight beside the headline Make time for good things, with search and category filters below."></a>
+
+<a href="https://jwansrajha.github.io/day20-the-weekend/"><img src="./assets/the-weekend-live.svg" width="188" height="40" alt="Try the live demo"></a>
+
+[View source code](https://github.com/jwansrajha/day20-the-weekend) · [Explore the tests](https://github.com/jwansrajha/day20-the-weekend#tests-and-build)
+
+## Study Corner
 
 <a href="https://github.com/jwansrajha/day19-study-corner"><img src="./assets/study-corner.svg" width="1000" alt="Study Corner project illustration showing its sign-in flow. Open the repository."></a>
 
